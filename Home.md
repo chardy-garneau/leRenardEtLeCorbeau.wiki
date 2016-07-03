@@ -1,1 +1,1 @@
-Welcome to the leRenardEtLeCorbeau wiki!
+Bienvenue sur leRenardEtLeCorbeau wiki!
