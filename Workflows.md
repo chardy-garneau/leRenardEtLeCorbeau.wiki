@@ -1,6 +1,6 @@
 # Workflow
 **Premier planing**
 
-* Recherche de la documentation pour la programmation du système de chat par Pedro. Après ses recherches, il va travailler avec l'autre personne chargée de la programmation (Anic Barriault).
+* Recherche de la documentation pour la programmation du système de «chat» par Junior Brito. Après ses recherches, Junior travaillera avec Anick Barriault pour la programmation.
 
-* Analyser le matériel actuellement utilisé pour faire les rapports en charge de Daniel Beaudet. Ensuite, ils seront validés par Marilyn Dufour.
+* Analyse du matériel actuellement utilisé pour faire les rapports par Daniel Beaudet. Ensuite, cette analyse sera validée par Marilyn Dufour.
