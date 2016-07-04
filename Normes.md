@@ -1,4 +1,4 @@
 # Normes
 
-1. Chaque changement doit avoir une description concise des modifications effectuées au code;
-2. Chaque changement doit être fait dans une branche différente de la Master.
+1. Tout changement effectué au code doit avoir une description concise des modifications;
+2. Tout changement doit être exécuté dans une branche différente de la branche Master.
