@@ -9,6 +9,7 @@ Chargé(s) de créer une interface fonctionnelle en se basant sur la maquette gr
 
 ## Programmeur(s) web
 Chargé(s) de faire les liens entre les serveurs et le client.
+
 **Membre(s) assigné(s):**
 * Anick Barriault;
 * Pedro Julio Junior Lora Brito.
