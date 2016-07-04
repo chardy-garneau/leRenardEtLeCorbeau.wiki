@@ -1,5 +1,5 @@
 # Description du projet
-Les agents doivent prendre des notes papier, et sur leur cellulaire tout au long de la journée. Ce n’est qu’à la fin de la journée qu’ils envoient leurs rapports à leur chef d’équipe. Le manque de communication est la principale problématique.
+Les agents doivent prendre des notes sur papier et sur leur cellulaire tout au long de la journée. Ce n’est qu’à la fin de la journée qu’ils envoient leurs rapports à leur chef d’équipe. Le manque de communication est la principale problématique sur laquelle nous devrons proposer une solution. 
 
 ***
 
