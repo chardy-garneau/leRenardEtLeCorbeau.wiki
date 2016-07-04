@@ -3,9 +3,9 @@ Les agents doivent prendre des notes papier, et sur leur cellulaire tout au long
 
 **Membres de l’équipe**
 
-Jimmy Gilbert : masterjim@gmail.com;
-Marilyn Dufour : marilynduf@gmail.com;
-Anick Barriault : anickbarr@gmail.com;
-Charles Hardy : hardy.charles909@gmail.com;
-Daniel Beaudet : beaudetdaniel750@gmail.com;
-Pedro Julio Junior Lora Brito : pjj.brito@gmail.com.
+* Jimmy Gilbert : masterjim@gmail.com;
+* Marilyn Dufour : marilynduf@gmail.com;
+* Anick Barriault : anickbarr@gmail.com;
+* Charles Hardy : hardy.charles909@gmail.com;
+* Daniel Beaudet : beaudetdaniel750@gmail.com;
+* Pedro Julio Junior Lora Brito : pjj.brito@gmail.com.
